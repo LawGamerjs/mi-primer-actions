@@ -1,0 +1,8 @@
+name: Hola GitHub Action
+on: push
+jobs:
+    saludo:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Mostrar mensaje
+              run: echo "Hola! estoy usando GitHub Actions"
